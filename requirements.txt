@@ -1,0 +1,5 @@
+PyTelegramBotAPI
+requests
+psutil
+Flask
+firebase-admin
